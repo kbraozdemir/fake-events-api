@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "artist": "Mor ve Ötesi",
+    "date": "2025-11-05",
+    "location": "Istanbul Harbiye",
+    "image": "https://via.placeholder.com/300x400?text=Mor+ve+Otesi"
+  },
+  {
+    "id": 2,
+    "artist": "Melike Sahin",
+    "date": "2025-11-08",
+    "location": "Ankara MEB Surah Hall",
+    "image": "https://via.placeholder.com/300x400?text=Melike+Sahin"
+  },
+  {
+    "id": 3,
+    "artist": "Teoman",
+    "date": "2025-11-10",
+    "location": "Izmir Arena",
+    "image": "https://via.placeholder.com/300x400?text=Teoman"
+  },
+  {
+    "id": 4,
+    "artist": "Sezen Aksu",
+    "date": "2025-11-12",
+    "location": "Antalya Open Air",
+    "image": "https://via.placeholder.com/300x400?text=Sezen+Aksu"
+  },
+  {
+    "id": 5,
+    "artist": "Duman",
+    "date": "2025-11-15",
+    "location": "Bursa Cultural Center",
+    "image": "https://via.placeholder.com/300x400?text=Duman"
+  },
+  {
+    "id": 6,
+    "artist": "Athena",
+    "date": "2025-11-18",
+    "location": "Eskisehir Stadium",
+    "image": "https://via.placeholder.com/300x400?text=Athena"
+  },
+  {
+    "id": 7,
+    "artist": "Mabel Matiz",
+    "date": "2025-11-20",
+    "location": "Istanbul Zorlu PSM",
+    "image": "https://via.placeholder.com/300x400?text=Mabel+Matiz"
+  },
+  {
+    "id": 8,
+    "artist": "Cem Adrian",
+    "date": "2025-11-22",
+    "location": "Izmir Kulturpark",
+    "image": "https://via.placeholder.com/300x400?text=Cem+Adrian"
+  },
+  {
+    "id": 9,
+    "artist": "Kalben",
+    "date": "2025-11-24",
+    "location": "Ankara CerModern",
+    "image": "https://via.placeholder.com/300x400?text=Kalben"
+  },
+  {
+    "id": 10,
+    "artist": "Zeynep Bastik",
+    "date": "2025-11-26",
+    "location": "Antalya Expo Center",
+    "image": "https://via.placeholder.com/300x400?text=Zeynep+Bastik"
+  },
+  {
+    "id": 11,
+    "artist": "Kenan Dogulu",
+    "date": "2025-11-28",
+    "location": "Istanbul Bostanci Show Center",
+    "image": "https://via.placeholder.com/300x400?text=Kenan+Dogulu"
+  },
+  {
+    "id": 12,
+    "artist": "Nil Karaibrahimgil",
+    "date": "2025-12-01",
+    "location": "Izmir Tepekule",
+    "image": "https://via.placeholder.com/300x400?text=Nil+Karaibrahimgil"
+  },
+  {
+    "id": 13,
+    "artist": "Haluk Levent",
+    "date": "2025-12-03",
+    "location": "Adana Open Air",
+    "image": "https://via.placeholder.com/300x400?text=Haluk+Levent"
+  },
+  {
+    "id": 14,
+    "artist": "Mehmet Erdem",
+    "date": "2025-12-05",
+    "location": "Gaziantep Sahne",
+    "image": "https://via.placeholder.com/300x400?text=Mehmet+Erdem"
+  },
+  {
+    "id": 15,
+    "artist": "Candan Ercetin",
+    "date": "2025-12-07",
+    "location": "Istanbul Cemil Topuzlu",
+    "image": "https://via.placeholder.com/300x400?text=Candan+Ercetin"
+  },
+  {
+    "id": 16,
+    "artist": "Emir Taha",
+    "date": "2025-12-09",
+    "location": "Ankara IF Performance",
+    "image": "https://via.placeholder.com/300x400?text=Emir+Taha"
+  },
+  {
+    "id": 17,
+    "artist": "Can Bonomo",
+    "date": "2025-12-11",
+    "location": "Izmir Hangout",
+    "image": "https://via.placeholder.com/300x400?text=Can+Bonomo"
+  },
+  {
+    "id": 18,
+    "artist": "Gaye Su Akyol",
+    "date": "2025-12-13",
+    "location": "Istanbul Babylon",
+    "image": "https://via.placeholder.com/300x400?text=Gaye+Su+Akyol"
+  },
+  {
+    "id": 19,
+    "artist": "Manuş Baba",
+    "date": "2025-12-15",
+    "location": "Antalya Konyaalti Arena",
+    "image": "https://via.placeholder.com/300x400?text=Manus+Baba"
+  },
+  {
+    "id": 20,
+    "artist": "Ezhel",
+    "date": "2025-12-17",
+    "location": "Istanbul Volkswagen Arena",
+    "image": "https://via.placeholder.com/300x400?text=Ezhel"
+  }
+]

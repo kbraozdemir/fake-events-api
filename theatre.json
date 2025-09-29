@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "Ferhangi Şeyler",
+    "date": "2025-10-12",
+    "location": "Ankara DT",
+    "image": "https://via.placeholder.com/300x400?text=Ferhangi+Şeyler"
+  },
+  {
+    "id": 2,
+    "title": "Bir Delinin Hatıra Defteri",
+    "date": "2025-10-18",
+    "location": "İstanbul Moda Sahnesi",
+    "image": "https://via.placeholder.com/300x400?text=Bir+Delinin+Hatıra+Defteri"
+  },
+  {
+    "id": 3,
+    "title": "Cimri",
+    "date": "2025-10-20",
+    "location": "İzmir DT",
+    "image": "https://via.placeholder.com/300x400?text=Cimri"
+  },
+  {
+    "id": 4,
+    "title": "Vahşi Batı",
+    "date": "2025-10-22",
+    "location": "Bursa Sanat Tiyatrosu",
+    "image": "https://via.placeholder.com/300x400?text=Vahşi+Batı"
+  },
+  {
+    "id": 5,
+    "title": "Köprüdeki Adam",
+    "date": "2025-10-25",
+    "location": "Eskişehir Şehir Tiyatrosu",
+    "image": "https://via.placeholder.com/300x400?text=Köprüdeki+Adam"
+  },
+  {
+    "id": 6,
+    "title": "İki Kişilik Hırgür",
+    "date": "2025-10-28",
+    "location": "Antalya DT",
+    "image": "https://via.placeholder.com/300x400?text=İki+Kişilik+Hırgür"
+  },
+  {
+    "id": 7,
+    "title": "Aşkımız Aksaray’ın En Büyük Yangını",
+    "date": "2025-11-01",
+    "location": "İstanbul DT",
+    "image": "https://via.placeholder.com/300x400?text=Aksaray+Yangını"
+  },
+  {
+    "id": 8,
+    "title": "Martı",
+    "date": "2025-11-03",
+    "location": "İzmir Sahne Tozu",
+    "image": "https://via.placeholder.com/300x400?text=Martı"
+  },
+  {
+    "id": 9,
+    "title": "Kadınlar, Filler ve Saireler",
+    "date": "2025-11-05",
+    "location": "Ankara CerModern",
+    "image": "https://via.placeholder.com/300x400?text=Kadınlar+Filler"
+  },
+  {
+    "id": 10,
+    "title": "Tartuffe",
+    "date": "2025-11-08",
+    "location": "Trabzon DT",
+    "image": "https://via.placeholder.com/300x400?text=Tartuffe"
+  },
+  {
+    "id": 11,
+    "title": "Benim Güzel Pabuçlarım",
+    "date": "2025-11-10",
+    "location": "İstanbul DasDas",
+    "image": "https://via.placeholder.com/300x400?text=Güzel+Pabuçlarım"
+  },
+  {
+    "id": 12,
+    "title": "Sırça Köşk",
+    "date": "2025-11-12",
+    "location": "Kayseri DT",
+    "image": "https://via.placeholder.com/300x400?text=Sırça+Köşk"
+  },
+  {
+    "id": 13,
+    "title": "Kuvayi Milliye Destanı",
+    "date": "2025-11-15",
+    "location": "İzmir DT",
+    "image": "https://via.placeholder.com/300x400?text=Kuvayi+Milliye"
+  },
+  {
+    "id": 14,
+    "title": "Deli Dumrul",
+    "date": "2025-11-18",
+    "location": "Gaziantep Şehir Tiyatrosu",
+    "image": "https://via.placeholder.com/300x400?text=Deli+Dumrul"
+  },
+  {
+    "id": 15,
+    "title": "Kafkas Tebeşir Dairesi",
+    "date": "2025-11-20",
+    "location": "İstanbul DT",
+    "image": "https://via.placeholder.com/300x400?text=Kafkas+Tebeşir"
+  },
+  {
+    "id": 16,
+    "title": "Hayvan Çiftliği",
+    "date": "2025-11-22",
+    "location": "Ankara DT",
+    "image": "https://via.placeholder.com/300x400?text=Hayvan+Çiftliği"
+  },
+  {
+    "id": 17,
+    "title": "Romeo ve Juliet",
+    "date": "2025-11-25",
+    "location": "İzmir Sahne Tozu",
+    "image": "https://via.placeholder.com/300x400?text=Romeo+Juliet"
+  },
+  {
+    "id": 18,
+    "title": "Ay Carmela",
+    "date": "2025-11-28",
+    "location": "İstanbul Kadıköy Halk Eğitim",
+    "image": "https://via.placeholder.com/300x400?text=Ay+Carmela"
+  },
+  {
+    "id": 19,
+    "title": "Küçük Prens",
+    "date": "2025-12-01",
+    "location": "Antalya DT",
+    "image": "https://via.placeholder.com/300x400?text=Küçük+Prens"
+  },
+  {
+    "id": 20,
+    "title": "Kral Lear",
+    "date": "2025-12-05",
+    "location": "Bursa Sanat Tiyatrosu",
+    "image": "https://via.placeholder.com/300x400?text=Kral+Lear"
+  }
+]

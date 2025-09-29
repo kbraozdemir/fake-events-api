@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Stand-up Türkiye Tour",
+    "cities": ["Izmir", "Antalya", "Eskisehir"],
+    "startDate": "2025-10-20",
+    "image": "https://via.placeholder.com/300x400?text=Stand-up+Tour"
+  },
+  {
+    "id": 2,
+    "name": "Anatolian Theatre Tour",
+    "cities": ["Samsun", "Trabzon", "Erzurum"],
+    "startDate": "2025-11-01",
+    "image": "https://via.placeholder.com/300x400?text=Theatre+Tour"
+  },
+  {
+    "id": 3,
+    "name": "Rock Türkiye Tour",
+    "cities": ["Istanbul", "Bursa", "Adana"],
+    "startDate": "2025-11-15",
+    "image": "https://via.placeholder.com/300x400?text=Rock+Tour"
+  },
+  {
+    "id": 4,
+    "name": "Indie Voices Tour",
+    "cities": ["Ankara", "Izmir", "Gaziantep"],
+    "startDate": "2025-11-25",
+    "image": "https://via.placeholder.com/300x400?text=Indie+Tour"
+  },
+  {
+    "id": 5,
+    "name": "Comedy Nights Tour",
+    "cities": ["Istanbul", "Konya", "Mersin"],
+    "startDate": "2025-12-05",
+    "image": "https://via.placeholder.com/300x400?text=Comedy+Tour"
+  }
+]
