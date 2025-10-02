@@ -13,7 +13,8 @@ Bu havuz, portföy projeleri için modüler, sahte etkinlik verileri sağlar. Ti
 Verileri doğrudan GitHub ham bağlantılarından alabilirsiniz:
 
 ```js
-fetch("https://raw.githubusercontent.com/kubra-dev/fake-events-api/main/theatre.json")
+fetch("https://raw.githubusercontent.com/kbraozdemir/fake-events-api/main/theatre.json")
+
 ```
 
 Veya deponuzu klonlayın ve JSON Server kullanarak yerel olarak sunun:
